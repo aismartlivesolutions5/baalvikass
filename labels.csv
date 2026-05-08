@@ -1,0 +1,23 @@
+video_id,risk_label,sub_label,description
+low_risk_1,LOW_RISK,engaged_clear_speech,Child maintains eye contact and answers question clearly with complete sentence. Good articulation and grammar. Confident tone.
+low_risk_2,LOW_RISK,calm_focused,Child sits still with straight posture. Follows instruction smoothly with two controlled claps. Remains attentive throughout.
+low_risk_3,LOW_RISK,follows_instructions,Child executes multi-step task correctly in order: points to nose then shows two fingers. Good comprehension and focus.
+low_risk_4,LOW_RISK,articulate_speaker,Child responds with complete sentence using proper grammar. Clear articulation. Engaged and maintains attention toward voice.
+low_risk_5,LOW_RISK,engaged_clear_speech,Child answers question clearly with complete sentence and good grammar. Calm confidence and clear articulation.
+low_risk_6,LOW_RISK,articulate_speaker,Child attempts to spell but shows clumsy/awkward delivery with self-corrections. Mild fidgeting but not nervous or shy.
+
+
+medium_risk_1,MEDIUM_RISK,shy_warming_up,Child shows shyness and fear. Avoids eye contact looking down. Worried eyes shoulder tension hands close to chest. Very soft hesitant voice with long pauses.
+medium_risk_2,MEDIUM_RISK,moderately_distracted,Child gets distracted looking away and tapping fingers. Refocuses near end. Answers shyly with downward gaze soft voice minimal eye contact.
+medium_risk_3,MEDIUM_RISK,nervous_participates,Child shows nervousness with wide eyes lip biting fidgeting fingers and trembling hands. Still attempts task and claps timidly. Looks away quickly after responding.
+medium_risk_4,MEDIUM_RISK,mild_hyperactivity,Child constantly fidgets squirming shifting weight bouncing playing with clothes tapping desk. Gaze drifts but refocuses briefly. Still participates and answers.
+medium_risk_5,MEDIUM_RISK,speech_delay,Child attempts to speak but struggles with articulation. Broken syllables long pauses unclear pronunciation. Shows concentration and effort while trying.
+
+medium_risk_7,MEDIUM_RISK,nervous_participates,Child remains silent for 4 seconds showing clear anxiety: avoids eye contact rapid blinking lip biting fidgeting fingers trembling. Then answers nervously with hesitation and shaky voice.
+
+high_risk_1,HIGH_RISK,severely_inattentive,Child does not answer at all. Completely silent. Avoids looking toward voice. Looks away to side and down. Mild fidgeting. Blank neutral face. Distracted throughout.
+high_risk_2,HIGH_RISK,extreme_hyperactivity,Child shows hyperactive behavior with instant reaction bouncy restless body rapid head nods big hand gestures tapping desk leaning forward. Speaks very fast and loud. Repeats words.
+high_risk_3,HIGH_RISK,severely_inattentive,Child looks away 70 percent of time. Avoids eye contact completely. Does not respond to instruction at all. Stays disengaged throughout. Minimal facial expression.
+high_risk_4,HIGH_RISK,highly_distressed,Child is highly distressed with crying and sobbing. Sad expression throughout. Withdrawn posture shoulders curled. Shakes head refuses to participate. No verbal response.
+high_risk_5,HIGH_RISK,extreme_hyperactivity,Child shows extreme hyperactivity with constant bouncing leaning rapid head turns restless hands impulsive movement. Cannot sit still. Does not complete task properly. No speech control.
+high_risk_6,HIGH_RISK,oppositional,Child actively refuses instruction. Deliberately turns away crosses arms hides hands. Firm head shake with defiant expression. Says no once. Resistant throughout refuses compliance.
